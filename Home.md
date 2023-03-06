@@ -12,3 +12,6 @@ CYF 22-23 Final Project /  NW5 Cohort
 
 Pages:
 *  [Github Rules](https://github.com/Miladepour/Project-Kunji-SyntaxSquad/wiki/Github-rules)
+* [Pull Request Template](https://github.com/Miladepour/Project-Kunji-SyntaxSquad/wiki/Pull-Request-Template)
+* [User Story Template](https://github.com/Miladepour/Project-Kunji-SyntaxSquad/wiki/User-Story-Template)
+* [What is the review process for a pull request?](https://github.com/Miladepour/Project-Kunji-SyntaxSquad/wiki/What-is-the-review-process-for-a-pull-request%3F)
