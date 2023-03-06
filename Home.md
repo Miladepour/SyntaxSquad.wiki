@@ -1,1 +1,11 @@
 Welcome to the Project-Kunji- by SyntaxSquad wiki!
+CYF 22-23 Final Project /  NW5 Cohort
+
+**Team members and roles:**
+Vlad Ene (PM)
+Natalia Shilyaeva (PM)
+Katarina Radovanović (PM)
+Bahar Bazargan (Developer)
+Haroon Ali (Developer)
+Cuneyt Turker (Developer)
+Milad Ebrahimpour (Developer)
