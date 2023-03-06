@@ -10,4 +10,4 @@ CYF 22-23 Final Project /  NW5 Cohort
 * Cuneyt Turker (Developer)
 * Milad Ebrahimpour (Developer)
 
-* Github Rules
+* 
