@@ -9,3 +9,5 @@ Bahar Bazargan (Developer)
 Haroon Ali (Developer)
 Cuneyt Turker (Developer)
 Milad Ebrahimpour (Developer)
+
+* Github Rules
