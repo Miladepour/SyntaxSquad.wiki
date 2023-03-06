@@ -1,11 +1,3 @@
----
-name: "👥 User story"
-about: Create a new user story
-title: ""
-labels: enhancement
-assignees: ""
----
-
 ## Story
 
 - **As a** .............
